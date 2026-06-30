@@ -1,0 +1,29 @@
+{
+  "users": [
+    {
+      "number": "6281996353992",
+      "id": "ID-D4D37AD4",
+      "role": "owner",
+      "expired": 1782863634,
+      "banned": false,
+      "createdAt": "2026-06-29T13:05:28.245Z",
+      "whatsapp": "258716733599886@lid",
+      "lastActive": "2026-06-30T00:00:19.459Z"
+    },
+    {
+      "number": "6285772769408",
+      "id": "ID-ABE9C2F3",
+      "role": "member",
+      "expired": 1782830490,
+      "banned": false,
+      "createdAt": "2026-06-29T14:41:07.052Z",
+      "whatsapp": "145058242289744@lid",
+      "lastActive": "2026-06-29T14:45:03.343Z"
+    }
+  ],
+  "settings": {
+    "120363426042516791@g.us": {
+      "antilink": true
+    }
+  }
+}
